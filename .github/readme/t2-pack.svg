@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="50" viewBox="0 -3 160 50">
-  <title>Student pack</title>
-  <rect x=".5" y=".5" width="159" height="43" rx="8" fill="#122b44" stroke="#38546e"/>
-  <path d="M25 12v13m-5-5 5 5 5-5M16 25v4q0 2 2 2h14q2 0 2-2v-4" fill="none" stroke="#91d1ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="94" y="27" font-weight="700" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" fill="#fff">Student pack</text>
-</svg>
