@@ -1,3 +1,30 @@
+# [![PolyU AI & Robotics Club · Tutorial 2 · What links A and B? · Watch the 16-second clip](.github/readme/t2-motion.svg)](https://github.com/PolyU-FENG-AI-Robotics-Club/AI-RoboticsClubMecha2027/raw/refs/heads/main/Tutorial%202/Tutorial_2_Preview.mp4)
+
+<div align="center">
+
+[![Download the student pack](.github/readme/t2-pack.svg)](https://github.com/PolyU-FENG-AI-Robotics-Club/AI-RoboticsClubMecha2027/raw/refs/heads/main/Tutorial%202/Tutorial_2_Student.zip)
+[![Read the brief](.github/readme/t2-brief.svg)](./Tutorial%202/01_Start_here.pdf)
+[![Submit your reply](.github/readme/t2-reply.svg)](https://github.com/PolyU-FENG-AI-Robotics-Club/AI-RoboticsClubMecha2027/discussions/17)
+[![Tutorial 1](.github/readme/t2-previous.svg)](#tutorial-1--ai-assisted-cad)
+
+</div>
+
+## Tutorial 2 · Mechanical reverse engineering
+
+**Due 3 Jan 2027, 23:59 HKT** &nbsp; · &nbsp; Individual work &nbsp; · &nbsp; One reply in English
+
+A motor turns shaft **A**. The cover hides everything between **A** and **B**. [Watch the 16-second clip](https://github.com/PolyU-FENG-AI-Robotics-Club/AI-RoboticsClubMecha2027/raw/refs/heads/main/Tutorial%202/Tutorial_2_Preview.mp4) and follow the two dots. What could make them move that way?
+
+| Step | What to save |
+| :-- | :-- |
+| **1. Predict** | Choose one motion in the [brief](./Tutorial%202/01_Start_here.pdf). Sketch the hidden mechanism and mark where B will stop. |
+| **2. Check** | After saving the sketch, open `03_After_sketch.zip`. Use the drawing or FreeCAD to test your prediction. Show what you revised or ruled out. |
+| **3. Hand over** | Use `Reply_template.md` to [reply in Discussion #17](https://github.com/PolyU-FENG-AI-Robotics-Club/AI-RoboticsClubMecha2027/discussions/17). Attach the first sketch and annotated check. Give a step a teammate can repeat. |
+
+**Already working on TR or BR?** Use an existing decision and your own redacted evidence. [See both options and the submission checklist](./Tutorial%202/).
+
+---
+
 # [![PolyU AI & Robotics Club · ABU Robocon 2027 · Mechanical Track · The Pursuit of Mustika Nusantara](.github/readme/robocon.svg)](#reference-answer)
 
 <div align="center">
