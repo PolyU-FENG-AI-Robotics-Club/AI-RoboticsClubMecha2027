@@ -15,7 +15,7 @@
 
 **Individual work** &nbsp; · &nbsp; 5–8 hours &nbsp; · &nbsp; Due one week after release
 
-| [![R2 tool holding the original ball](.github/readme/r2-tool.png)][t2-pdf] | [![Guard plate B highlighted in green](.github/readme/r2-guard.png)][t2-cad] | [![Both robots touching the Mustika during handover](.github/readme/r2-support.png)][t2-handover] |
+| [![R2 tool holding the original ball](.github/readme/r2-tool.png)][t2-pdf] | [![Guard plate B highlighted in green](.github/readme/r2-guard.png)][t2-cad] | [![Both robots touching the Mustika during handover](.github/readme/r2-support.svg)][t2-handover] |
 | :--: | :--: | :--: |
 | **Inspect**<br>Trace the contacts | **Redesign**<br>Edit Guard plate B | **Hand over**<br>Check support and exit |
 
